@@ -1,0 +1,19 @@
+ID,Check,Passed,Details
+V1,"c = 100: no waiting, no callbacks",PASS,"avg queue delay 0.000, callbacks 0, utilization 0.0632 (offered 0.0633, a/c = 0.0625)"
+V2,"p = 0: no callbacks, P(t) = 0",PASS,"callbacks 0, max P(t) = 0"
+V3,integral Q dt = sum of queue delays,PASS,"27,771.0902 vs 27,771.0902"
+V3,integral P dt = sum of callback delays,PASS,"1,210.0000 vs 1,210.0000"
+V3,integral B dt = sum of service times,PASS,"3,115.6410 vs 3,115.6410"
+V3,integral (Q+B+P) dt = sum of times in system,PASS,"32,096.7312 vs 32,096.7312"
+V4,interarrival times ~ Exp(mean 1.2),PASS,"n = 11972, mean 1.1999, z = -0.01, KS p-value 0.909"
+V4,"service times ~ Uniform(5, 10)",PASS,"n = 11972, mean 7.4799, min 5.001, max 10.000, z = -1.53, KS p-value 0.122"
+V4,share of eligible callers choosing a callback = 0.30,PASS,"n eligible = 11007, share 0.2982, z = -0.42"
+V5,"every logged event follows the event graph (state changes, conditions, triggered events)",PASS,"44,992 events in 24 runs, violations: 0"
+V5,"state never negative, B <= c",PASS,"min Q,B,P = [0, 0, 0], max B = 5"
+V5,no available agent while the hold queue is non-empty (Q > 0 => B = c),PASS,968 distinct event times checked
+V5,FCFS: calls start service in the order they joined the queue,PASS,
+V5,"callbacks only when Q > K at arrival, callback delay = 10 min",PASS,121 callback calls checked
+V6,"growth of calls in system, c = 4",PASS,simulated 17.5 ± 0.8 calls/h vs. theory 18.0 calls/h
+V6,"growth of calls in system, c = 5",PASS,simulated 9.5 ± 0.9 calls/h vs. theory 10.0 calls/h
+V6,"growth of calls in system, c = 6",PASS,simulated 1.9 ± 0.8 calls/h vs. theory 2.0 calls/h
+V7,M/M/5 with rho = 0.75: simulated Wq vs. Erlang C,PASS,"simulated 2.781 ± 0.275 min (95 % CI, 10 runs of 20,000 min) vs. exact 2.771 min"

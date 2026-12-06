@@ -1,0 +1,20 @@
+Output,Value,Unit,Requirement
+Average delay in hold queue,65.65269558433539,min,General 1
+Average delay in callback list,10.0,min,General 1
+Average delay before service (queue + callback),68.51321567889805,min,P04 output 1
+  - direct calls,62.33268507631509,min,P04 output 1
+  - callback calls,83.93900280270012,min,P04 output 1
+Average time in system,75.87879719048584,min,General 2
+Time-average number in hold queue,43.865792584931626,calls,General 3
+Time-average number in callback list,1.9112540625529646,calls,General 3
+Time-average number in system (Q + B),48.787099592648886,calls,General 4
+Time-average number in system incl. callbacks (Q + B + P),50.69835365520184,calls,General 4
+Agent utilization,0.9842614015434517,-,"General 5, P04 output 2"
+Calls served within 5 min (callback time included),7.801418439716312,%,P04 output 3
+Calls with hold-queue wait <= 5 min (callback time excluded),7.801418439716312,%,extra
+Average hold-queue delay of waiting calls only,67.405558815956,min,extra
+Calls with zero hold-queue delay,2.6004728132387704,%,extra
+Calls that chose a callback,28.60520094562648,%,extra
+Number of calls,423.0,calls,extra
+Maximum hold-queue length,97.0,calls,extra
+End of run (last call leaves),633.0921794791311,min,extra
