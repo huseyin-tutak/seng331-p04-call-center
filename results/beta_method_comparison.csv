@@ -1,0 +1,3 @@
+measure,pilot S(n0),"n* by (9.2), t_{i-1}","slide approximation, z","M/M/1 notebook, t_{n0-1}"
+Delay in hold queue,15.200408297633796,225,222,296
+Delay before service: queue + callback (P04),15.293806541871392,228,225,300

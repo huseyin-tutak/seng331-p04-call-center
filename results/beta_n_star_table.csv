@@ -1,0 +1,6 @@
+n*(beta) from the pilot,beta = 0.5 min,beta = 1 min,beta = 2 min,beta = 3 min,beta = 5 min
+Delay in hold queue,3553,891,225,102,38
+Delay in callback list,10,10,10,10,10
+Delay before service: queue + callback (P04),3597,901,228,103,39
+  - direct calls,3848,964,243,110,41
+  - callback calls,3057,767,194,88,33
