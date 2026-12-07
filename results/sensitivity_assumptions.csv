@@ -1,0 +1,13 @@
+variant,response,base model,variant mean,difference,95 % CI of difference,significant
+"A3': callback delay ~ Uniform(8, 12)",Delay before service (min),61.23290884648673,61.23124582878208,-0.001663017704659718,"[-0.005, 0.002]",no
+"A3': callback delay ~ Uniform(8, 12)","Delay, direct calls (min)",56.05224709953664,56.05259035959067,0.00034326005401109385,"[-0.009, 0.010]",no
+"A3': callback delay ~ Uniform(8, 12)","Delay, callback calls (min)",74.86621739197096,74.85766860892328,-0.008548783047680517,"[-0.040, 0.023]",no
+"A3': callback delay ~ Uniform(8, 12)",Delay in hold queue (min),58.46717438797416,58.465519365470165,-0.0016550225040015986,"[-0.006, 0.003]",no
+"A3': callback delay ~ Uniform(8, 12)",% served within 5 min,6.651760766333229,6.66113331050441,0.009372544171180362,"[-0.015, 0.034]",no
+"A3': callback delay ~ Uniform(8, 12)",Agent utilization,0.9860070545680136,0.9859708698426893,-3.6184725324264176e-05,"[-0.000, 0.000]",no
+A5': callbacks have priority,Delay before service (min),61.23290884648673,61.23675475934202,0.003845912855286385,"[-0.039, 0.046]",no
+A5': callbacks have priority,"Delay, direct calls (min)",56.05224709953664,80.41344703660887,24.36119993707221,"[23.629, 25.093]",yes
+A5': callbacks have priority,"Delay, callback calls (min)",74.86621739197096,11.712529172688365,-63.1536882192826,"[-64.773, -61.535]",yes
+A5': callbacks have priority,Delay in hold queue (min),58.46717438797416,58.47169246607582,0.004518078101655783,"[-0.038, 0.047]",no
+A5': callbacks have priority,% served within 5 min,6.651760766333229,6.305468264028067,-0.34629250230516206,"[-0.399, -0.293]",yes
+A5': callbacks have priority,Agent utilization,0.9860070545680136,0.9860385296197194,3.1475051705886805e-05,"[-0.000, 0.000]",no
