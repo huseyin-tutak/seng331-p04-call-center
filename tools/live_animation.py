@@ -113,7 +113,7 @@ class LiveAnimation:
             c.create_text(x + w / 2, 90, text=label, fill="white" if rec else "#1B2A41", font=("Segoe UI", 10, "bold"))
 
         # hold queue: first come, first served
-        waiting = [r for r in calls if "join" in r and "start" not in r]
+        waiting = sorted((r for r in calls if "join" in r and "start" not in r), key=lambda r: r["join"])
         self.text(24, 165, f"Hold queue (FCFS)   Q = {len(waiting)}", 12, weight="bold")
         for i, r in enumerate(waiting[:180]):
             row, col = divmod(i, 30)

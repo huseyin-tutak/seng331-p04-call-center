@@ -11,7 +11,7 @@ Every requirement of the project description, where it is satisfied, and who own
 | G2 | Implement the discrete-event program in Python with SimPy | `CallCenter` class, `simpy.Resource` for the agents, processes for arrivals and calls | §5 | H | ☑ |
 | G3 | Jupyter notebook with proper comments and explanations | Every one of the code cells is preceded by a markdown explanation and contains comments (checked automatically); executed with all outputs saved | whole notebook | H + A | ☑ |
 | G4 | The notebook includes both the event graph and the SimPy code | Event graph and flowcharts stored as cell **attachments** (visible even if only the .ipynb is opened); all SimPy code inside the notebook, including the code of the live animation (`%%writefile`) | §3, §5 | H | ☑ |
-| G5 | Present the design and the implementation in class | 15 slides with speaker notes, animation | `presentation/` | H + A | ☑ |
+| G5 | Present the design and the implementation in class | 16 slides with speaker notes, animation | `presentation/` | H + A | ☑ |
 
 ## Outputs required for every project
 
@@ -52,7 +52,7 @@ Every requirement of the project description, where it is satisfied, and who own
 
 | ID | Requirement | How | Where | Owner | Done |
 |---|---|---|---|---|---|
-| B1 | +10 % bonus: 2D or 3D animation | Two 2D animations: a replay (`figures/animation.gif`) and a live window that runs the SimPy model step by step (`tools/live_animation.py`) | §11.1, §11.2, slide 14 | A | ☑ |
+| B1 | +10 % bonus: 2D or 3D animation | Two 2D animations: a replay (`figures/animation.gif`) and a live window that runs the SimPy model step by step (`tools/live_animation.py`) | §11.1, §11.2, slide 15 | A | ☑ |
 | L1 | E-mail group and project title to the research assistants (cc the instructor) | see `docs/TEAM_RESPONSIBILITIES.md` | — | H | ☐ |
 | L2 | Delivery on the announced date | tag `v1.0` + GitHub Release | GitHub | H + A | ☐ |
 | L3 | Demo in the last two weeks of term | slides + rehearsal | — | H + A | ☐ |

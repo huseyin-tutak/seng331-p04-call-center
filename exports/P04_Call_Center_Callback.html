@@ -10365,7 +10365,7 @@ Agent 5    0.979
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="9.-Number-of-Replications-for-an-Error-Margin-%CE%B2">9. Number of Replications for an Error Margin β<a class="anchor-link" href="#9.-Number-of-Replications-for-an-Error-Margin-%CE%B2">¶</a></h2><p>We want every confidence interval for an average queue delay to have half-width at most <strong>β</strong> (absolute error, in minutes). From the pilot variance $S^2(n_0)$, the number of replications needed is approximately</p>
 <p>$$n^*(\beta) \;=\; \min\Big\{\, i \ge n_0 \;:\; t_{i-1,\,1-\alpha/2}\,\sqrt{S^2(n_0)/i} \;\le\; \beta \Big\}.$$</p>
-<p>This is equation (9.2) of the course slides (Week 7–8); the slides also give the approximation $i \ge S^2(n)\,(z_{1-lpha/2}/eta)^2$ and the course's M/M/1 notebook and exercises use $i \ge S^2(n)\,(t_{n-1,\,1-lpha/2}/eta)^2$. The table below gives all three for β = 2 min so that they can be compared. The last one is larger because the t-quantile with only $n-1 = 9$ degrees of freedom is larger than the quantile that applies to the final sample size. We use (9.2) and <strong>check the result</strong>, because the pilot variance is itself only an estimate:</p>
+<p>This is equation (9.2) of the course slides (Week 7–8); the slides also give the approximation $i \ge S^2(n)\,(z_{1-\alpha/2}/\beta)^2$ and the course's M/M/1 notebook and exercises use $i \ge S^2(n)\,(t_{n-1,\,1-\alpha/2}/\beta)^2$. The table below gives all three for β = 2 min so that they can be compared. The last one is larger because the t-quantile with only $n-1 = 9$ degrees of freedom is larger than the quantile that applies to the final sample size. We use (9.2) and <strong>check the result</strong>, because the pilot variance is itself only an estimate:</p>
 <p>Procedure (sequential, so the final interval is guaranteed to meet β):</p>
 <ol>
 <li>compute $n^*$ for each queue-delay measure from the current variance and take the largest;</li>
@@ -12761,7 +12761,7 @@ python tools/live_animation.py --agents 6 --threshold 5 --speed 40
 <span class="s1">            c.create_text(x + w / 2, 90, text=label, fill="white" if rec else "#1B2A41", font=("Segoe UI", 10, "bold"))</span>
 
 <span class="s1">        # hold queue: first come, first served</span>
-<span class="s1">        waiting = [r for r in calls if "join" in r and "start" not in r]</span>
+<span class="s1">        waiting = sorted((r for r in calls if "join" in r and "start" not in r), key=lambda r: r["join"])</span>
 <span class="s1">        self.text(24, 165, f"Hold queue (FCFS)   Q = {len(waiting)}", 12, weight="bold")</span>
 <span class="s1">        for i, r in enumerate(waiting[:180]):</span>
 <span class="s1">            row, col = divmod(i, 30)</span>
